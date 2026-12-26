@@ -8,6 +8,8 @@
   <b>Real-time 3D conversion for the LumePad2</b> — the glasses-free 3D tablet from Leia, Inc.
 </p>
 
+<h3 align="center">🎬 Every stream Sunshine can send — now glasses-free 3D on your LumePad2, in real time.</h3>
+
 <p align="center">
   <img alt="Status" src="https://img.shields.io/badge/status-preview-orange">
   <img alt="Platform" src="https://img.shields.io/badge/platform-LumePad2-blue">
@@ -18,23 +20,21 @@
 
 ## ⚡ TL;DR
 
-> This build converts **anything Sunshine can stream** into 3D on a LumePad2 in real time.
->
-> 🖐️ **Hold three fingertips on the screen for 0.5 s** to toggle 3D mode.
-> 🎚️ A **disparity-gain slider** is hidden along the right edge.
-
-This real-time 3D conversion build is intended for **content viewing, not gaming**.
-Use the previous Moonlight3D release for SBS games — it has a faster display path and
-lower CPU demand on the tablet.
+- 🖐️ **Hold three fingertips on the screen for 0.5 s** to toggle 3D mode.
+- 🎚️ A **disparity-gain slider** is hidden along the right edge.
 
 **Finally!** You can now view anything in 3D on your LumePad2 without the
 browse-copy-and-wait routine. Local or NAS-hosted content, DVDs, Blu-rays, streaming
 services, and other sources can be viewed in 3D — converted in real time by your
-LumePad2.
+LumePad2. The enhancement that was "left as an exercise for the reader" by the previous maintainer has arrived!
+
 
 > [!NOTE]
-> Some applications may need **GPU acceleration disabled** allowing Sunshine to stream
-> them from your PC.
+> Some applications may need **GPU acceleration disabled** allowing Sunshine to stream them from your PC.
+> This real-time 3D conversion build is intended for **content viewing, not gaming**.
+> The previous <a href="https://github.com/LeiaInc/Moonlight3D">Moonlight3D</a> release for SBS games is the better choice — it has a faster display path and
+> lower CPU demand on the tablet.
+
 
 ---
 
@@ -62,7 +62,7 @@ The source lens type or the video player's frame zoom (used to remove letterboxi
 can also affect viewing comfort.
 
 > [!WARNING]
-> If the 3D effect is not comfortable or enjoyable (if it feels like *"just a
+> If the 3D effect is not comfortable or enjoyable (or if it feels like *"just a
 > distraction"*) — **do not use this program.**
 
 ---
@@ -117,4 +117,5 @@ If you are still waiting for **LeiaTube** to fix itself, try this build. Alterna
 
 ---
 
-<p align="center"><i>(Source coming soon.)</i></p>
+<p align="center"><i>Test build — sideload the APK to install (allow the prompt when Android asks).<br>
+Based on moonlight-android (GPLv3); source coming soon.</i></p>
